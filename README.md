@@ -30,8 +30,8 @@ This project uses [UV](https://docs.astral.sh/uv/) for Python package management
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Swiss-ai-Weeks/Tomorrows-Legal-Assistance
-   cd Tomorrows-Legal-Assistance
+   git clone https://github.com/thomas-corcoral/swiss-llm-apertus
+   cd swiss-llm-apertus
    ```
 
 2. **Create and activate the virtual environment:**
